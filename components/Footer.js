@@ -41,8 +41,6 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
               <Link href="/contact" className="hover:text-indigo-500 transition-colors">Contact Us</Link>
               <Link href="/faq" className="hover:text-indigo-500 transition-colors">FAQ</Link>
-              <Link href="/shipping" className="hover:text-indigo-500 transition-colors">Shipping</Link>
-              <Link href="/returns" className="hover:text-indigo-500 transition-colors">Returns</Link>
             </div>
           </div>
 
